@@ -1,0 +1,28 @@
+{
+  "yamnet_handle": "https://tfhub.dev/google/yamnet/1",
+  "sample_rate": 16000,
+  "feature_pooling": "mean_std_max_topk_mean",
+  "class_names": [
+    "bird",
+    "boat",
+    "cat",
+    "chicken",
+    "dog",
+    "explosion",
+    "human"
+  ],
+  "class_to_id": {
+    "bird": 0,
+    "boat": 1,
+    "cat": 2,
+    "chicken": 3,
+    "dog": 4,
+    "explosion": 5,
+    "human": 6
+  },
+  "input_dim": 4096,
+  "train_count": 132,
+  "val_count": 37,
+  "topk_ratio": 0.25,
+  "explosion_class": "explosion"
+}

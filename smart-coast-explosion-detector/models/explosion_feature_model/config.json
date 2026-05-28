@@ -1,0 +1,19 @@
+{
+  "sample_rate": 16000,
+  "fft_size": 512,
+  "hop_size": 512,
+  "time_frames": 32,
+  "mel_bins": 20,
+  "feature_type": 1,
+  "feature_len": 640,
+  "class_names": [
+    "bird",
+    "boat",
+    "cat",
+    "chicken",
+    "dog",
+    "explosion",
+    "human"
+  ],
+  "explosion_threshold": 0.54
+}
